@@ -1,5 +1,4 @@
 import { PlaywrightTestConfig, devices } from '@playwright/test'
-import path from 'path'
 
 // Use process.env.PORT by default and fallback to port 3000
 const PORT = process.env.PORT || 3000
@@ -12,7 +11,7 @@ const config: PlaywrightTestConfig = {
   // Timeout per test
   timeout: 5 * 1000,
   // Test directory
-  testDir: path.join(__dirname, 'e2e'),
+  testDir: './e2e',
   // If a test fails, retry it additional 2 times
   retries: 0,
   // Artifacts folder where screenshots, videos, and traces are stored.

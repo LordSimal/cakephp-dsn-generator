@@ -19,5 +19,5 @@ jobs:
         run: npx playwright install --with-deps
       - name: Playwright tests
         run: npm run test:e2e
-      - name: Lint & Code Style
-        run: npm run lint
+      - name: Format, lint & type check
+        run: npm run check

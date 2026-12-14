@@ -1,5 +1,3 @@
-'use client'
-
 import { useState } from 'react'
 import Conditional from './Conditional'
 import s from './Copy.module.scss'
@@ -16,7 +14,7 @@ export default function Copy({
   const [copied, setCopied] = useState<boolean>(false)
 
   const copy = (value: string) => {
-    navigator.clipboard.writeText(value).then(() => {
+    void navigator.clipboard.writeText(value).then(() => {
       setCopied(true)
       setTimeout(() => {
         setCopied(false)

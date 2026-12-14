@@ -1,5 +1,3 @@
-'use client'
-
 import { ChangeEvent, useState } from 'react'
 import Conditional from '@/components/Generics/Conditional'
 import Copy from '@/components/Generics/Copy'
