@@ -7,6 +7,5 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
 nvm use 24
-npm i
+npm ci
 npm run build
-pm2 restart dsn-generator
